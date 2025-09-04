@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="6dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+
+        <!-- Product Image -->
+        <ImageView
+            android:id="@+id/trending_plants_IV"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Product image"/>
+
+        <!-- Favorite Button -->
+
+        <!-- Product Name -->
+
+        <ImageView
+            android:id="@+id/favorites"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_below="@+id/trending_plants_name"
+            android:layout_alignBottom="@+id/linearLayout"
+            android:layout_alignParentEnd="true"
+            android:layout_margin="12dp"
+            android:layout_marginTop="461dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="-435dp"
+            android:contentDescription="Favorite button"
+            android:src="@drawable/baseline_favorite_border_24" />
+
+        <TextView
+            android:id="@+id/trending_plants_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/trending_plants_IV"
+            android:layout_marginTop="8dp"
+            android:text="Plant Name"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <!-- Price -->
+        <TextView
+            android:id="@+id/trending_plants_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/trending_plants_name"
+            android:layout_marginTop="4dp"
+            android:text="৳100"
+            android:textColor="@color/green"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <!-- Stock Information Container -->
+        <LinearLayout
+            android:id="@+id/linearLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/trending_plants_value"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <!-- Available Quantity -->
+            <TextView
+                android:id="@+id/trending_plants_available"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Available: 50"
+                android:textColor="#757575"
+                android:textSize="13sp" />
+
+            <!-- Sold Count -->
+            <TextView
+                android:id="@+id/trending_plants_sold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="• Sold: 100"
+                android:textColor="#757575"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
